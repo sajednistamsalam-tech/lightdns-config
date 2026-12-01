@@ -9,7 +9,7 @@
 
     "ad_dialog": {
         "connect_show_opens_ad": false,
-        "boost_show_opens_ad": false,
+        "boost_show_opens_ad": true,
         "height_percent": 80
     },
 
@@ -104,10 +104,10 @@
         {
             "id": "discount-month-001",
             "enabled": true,
-            "type": "offer",
-            "title": "تخفیف ویژه محدود",
-            "body": "سه عدد سرور 1 ماهه 5 گیگ با تخفیف ویژه موجود است\nقیمت: 69000 تومان\n\nو سه عدد اشتراک 1 ماهه 10 گیگ با تخفیف\nقیمت: 139000 تومان\n\nجهت تهیه، به پشتیبانی در قسمت اطلاعات پیام بدید یا با پشتیبانی تلگرام در ارتباط باشید.",
-            "date": "۱۴۰۵/۰۹/۰۸",
+            "type": "info",
+            "title": "ممنون از همراهی تون",
+            "body": "ممنون از اعتمادتون به ما اگر مشکلی داشتید با پشتیبانی تلگرام در ارتباط باشید.",
+            "date": "۱۴۰۵/۰۹/۱۰",
             "audience": "all",
             "button_text": "پشتیبانی تلگرام",
             "button_url": "http://t.me/lightdns_supp",
