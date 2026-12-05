@@ -10,7 +10,7 @@
     "ad_dialog": {
         "connect_show_opens_ad": false,
         "boost_show_opens_ad": false,
-        "height_percent": 150
+        "height_percent": 70
     },
 
     "free_access": {
