@@ -7,7 +7,7 @@
     "myket_url": "https://myket.ir/app/com.lightdns.ir",
     "ad_dialog": {
         "connect_show_opens_ad": false,
-        "boost_show_opens_ad": false,
+        "boost_show_opens_ad": true,
         "height_percent": 70
     },
     "free_access": {
@@ -99,7 +99,7 @@
             "body": "دوستان پروتکل UDP در کشور کاملا قطع شده و برای همینه که سرور ها قطع شدن و چاره ایی جز صبر کردن نیستش. پیشنهاد میکنم از جاهای مختلف سرور تهیه نکنید و پولتون رو هدر ندید",
             "date": "۱۴۰۵/۱۰/۱۱",
             "audience": "all",
-            "expires_at": "2026-12-31"
+            "expires_at": "2027-12-31"
         },
         {
             "id": "discount-month-001",
@@ -111,7 +111,7 @@
             "audience": "all",
             "button_text": "پشتیبانی تلگرام",
             "button_url": "https://t.me/lightdns_supp",
-            "expires_at": "2026-12-31"
+            "expires_at": "2027-12-31"
         },
         {
             "id": "server-update-1405-10-06",
